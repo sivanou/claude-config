@@ -1,0 +1,9 @@
+# Only track skills, agents, and settings
+*
+!.gitignore
+!settings.json
+!skills/
+!skills/**
+!agents/
+!agents/**
+.DS_Store
