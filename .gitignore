@@ -1,4 +1,4 @@
-# Only track skills, agents, and settings
+# Only track skills, agents, settings, and plugin config
 *
 !.gitignore
 !settings.json
@@ -6,4 +6,7 @@
 !skills/**
 !agents/
 !agents/**
+!plugins/
+!plugins/known_marketplaces.json
+!plugins/blocklist.json
 .DS_Store
